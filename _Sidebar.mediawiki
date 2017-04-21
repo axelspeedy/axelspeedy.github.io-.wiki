@@ -1,2 +1,7 @@
-**We Also Reccomend**
+* We Also Reccomend
 <!--ADD LINKS BELOW USE ASCIIDOC--!>
+**
+**
+**
+* Open a new issue to request a site added here
+** Also, if a site gets blocked please select the issue tab and open a new issue.
