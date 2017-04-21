@@ -1,5 +1,5 @@
 * We Also Reccomend
-<!--ADD LINKS BELOW USE ASCIIDOC--!>
+
 *-
 * -
 * -
